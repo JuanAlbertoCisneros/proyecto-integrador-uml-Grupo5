@@ -11,7 +11,7 @@ El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta d
 ## Integrantes y roles laborales
 * **Alexa Nicole Márquez Fernández** - 17-3920-2025
 * **Juan Alberto Cisneros Ayala** - 27-2794-2026
-* **Claudia Carolina Martínez Pérez** - 25-1225-2025
+* **Claudia Carolina Martinez Pérez** - 25-1225-2025
 
 ## Herramientas utilizadas
 * **Modelado UML:** StarUML versión 5.1.0
