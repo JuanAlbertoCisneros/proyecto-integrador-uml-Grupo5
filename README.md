@@ -14,8 +14,8 @@ El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta d
 * **Claudia Carolina Martínez Pérez** (25-1225-2025) — *[Rol laboral, p. ej.: Especialista en Persistencia, Scrum Master y Validación]*[cite: 2, 6]
 
 ## Herramientas utilizadas
-* **Modelado UML:** StarUML versión 5.1.0[cite: 1, 4]
-* **Base de datos / Persistencia:** SQL Server[cite: 4]
+* **Modelado UML:** StarUML versión 5.1.0
+* **Base de datos / Persistencia:** SQL Server
 * **Documentación y control de versiones:** Microsoft Word y GitHub[cite: 1, 6]
 
 ## Enlaces a documentos y diagramas
