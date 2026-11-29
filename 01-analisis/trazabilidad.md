@@ -1,5 +1,5 @@
 # Matriz inicial de trazabilidad (Requisitos — Reglas — Casos de uso)
-
+**[Pagina principal](../README.md)**
 | Requisito | Reglas asociadas | Casos de uso base |
 | :--- | :--- | :--- |
 | RF-01 | RN-01, RN-07 | CU-01, CU-07 |
