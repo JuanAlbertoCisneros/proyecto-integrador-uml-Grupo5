@@ -1,12 +1,15 @@
 # proyecto-integrador-uml-Grupo5
 
 ## Descripción del proyecto
-El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta de diseño desarrollada por nuestro equipo, actuando como consultora, para resolver la dispersión de información, el seguimiento manual, los conflictos de citas, la pérdida de historial y la dificultad para generar reportes en la atención estudiantil de una institución de educación superior. El proyecto abarca el análisis de requisitos, el modelado UML, la arquitectura, el diseño de persistencia y la gestión ágil mediante Scrum
+El **Sistema de Gestión de Atención Directa** es la propuesta de diseño desarrollada por este equipo; para resolver la dificultad de dispersión de información, seguimiento manual, conflictos de citas, pérdida del historial y para generar reportes de la institución. El proyecto abarca el análisis de requisitos, el modelado UML, la arquitectura y el diseño de persistencia.
 
 ## Objetivo y alcance
-* **Objetivo general:** Analizar, modelar y diseñar un sistema integral que centralice las solicitudes estudiantiles, asigne responsables, administre citas sin conflictos, conserve el historial de atención y facilite reportes para la toma de decisiones.
-* **Alcance funcional:** Registro y consulta de estudiantes; registro y categorización de solicitudes; asignación a personal responsable; programación, modificación y cancelación de citas; consulta de estado e historial; registro de resultados, observaciones y cierre; administración de usuarios, roles y permisos; notificaciones; y reportes de solicitudes, tiempos y carga de trabajo.
-* **Fuera de alcance:** *(Detallar aquí lo que el equipo excluyó explícitamente, por ejemplo: pasarela de pagos en línea, aplicación móvil nativa o integración en producción con sistemas académicos externos no modelados).*
+#### **Objetivo general**
+Analizar, modelar y diseñar un sistema integral que centralice las solicitudes estudiantiles, asigne responsables, administre citas sin conflictos, conserve el historial de atención y facilite reportes para la toma de decisiones.
+#### **Alcance funcional**
+Registro y consulta de estudiantes; registro y categorización de solicitudes; asignación a personal responsable; programación, modificación y cancelación de citas; consulta de estado e historial; registro de resultados, observaciones y cierre; administración de usuarios, roles y permisos; notificaciones; y reportes de solicitudes, tiempos y carga de trabajo.
+#### **Fuera de alcance**
+*(Detallar aquí lo que el equipo excluyó explícitamente, por ejemplo: pasarela de pagos en línea, aplicación móvil nativa o integración en producción con sistemas académicos externos no modelados).*
 
 ## Integrantes y roles laborales
 * **Alexa Nicole Márquez Fernández** - 17-3920-2025
@@ -15,13 +18,13 @@ El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta d
 
 ## Herramientas utilizadas
 * **Modelado UML:** StarUML versión 5.1.0
-* **Base de datos / Persistencia:** SQL Server
-* **Documentación y control de versiones:** Microsoft Word y GitHub.
+* **Base de datos** SQL Server
+* **Documentación** GitHub.
 
 ## Enlaces a documentos y diagramas
 * **Análisis:** [Documento de análisis](./01-analisis/)
 * **Modelado UML:** [Archivo editable proyecto.mdj](./02-modelo-uml/proyecto.mdj) y [Diagramas exportados](./02-modelo-uml/exportaciones/)
-* **Persistencia:** [Modelo lógico, diccionario y script SQL](./03-persistencia/)
+* **Estructura SQL:** [Modelo lógico, diccionario y script SQL](./03-persistencia/)
 * **Scrum:** [Backlogs, seguimiento y retrospectiva](./04-scrum/)
 * **Validación:** [Informe de validación](./05-validacion/)
 * **Presentación:** [Presentación para defensa](./07-presentacion/)
