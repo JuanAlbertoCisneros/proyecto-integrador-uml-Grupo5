@@ -36,8 +36,7 @@ El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta d
 El modelo lógico se deriva directamente del diagrama de clases y organiza las entidades principales (estudiantes, solicitudes, categorías, citas, personal/usuarios, historial de seguimiento y notificaciones), resolviendo las relaciones de muchos a muchos mediante tablas intermedias, definiendo claves primarias (PK) y foráneas (FK), y aplicando normalización e integridad referencial en SQL Server.
 
 ## Video explicativo (2 minutos)
-* **Archivo en el repositorio:** [solucion-2-minutos.mp4](./06-video/solucion-2-minutos.mp4).
-* *(Opcional)* **Enlace externo de respaldo:** *[Pegar enlace si también lo subieron a otra plataforma, asegurándote de que el archivo `.mp4` esté en `06-video/`]*
+* **Archivo en el repositorio:**.
 
 ## Resumen de Scrum y conclusiones
 * **Resumen de Scrum:** El trabajo se organizó en sprints enfocados en requisitos, comportamiento UML, arquitectura/clases, persistencia y validación/defensa, registrando backlogs, avances, impedimentos y retrospectiva en `04-scrum/`.
