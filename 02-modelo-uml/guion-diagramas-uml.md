@@ -1,5 +1,6 @@
 # Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
 **[Pagina principal](../README.md)**
+
 Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`).
 
 ## 1. Casos de uso (`01-casos-de-uso.png`)
