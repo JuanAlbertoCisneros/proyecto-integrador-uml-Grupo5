@@ -1,20 +1,10 @@
--- ============================================================================
--- Proyecto Integrador Grupal - AYDS-I
--- Sistema Integral de Gestión de Atención Universitaria
--- Script DDL: Modelo Lógico Relacional Normalizado (3FN) + Auditoría
--- Motor: Microsoft SQL Server (T-SQL)
--- ============================================================================
-
-IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'atencion_universitaria')
-BEGIN
-    CREATE DATABASE atencion_universitaria;
-END
+-- Crear la base de datos
+CREATE DATABASE atencion_universitaria;
 GO
-
 USE atencion_universitaria;
 GO
 
--- 1. Catálogo de Roles y Permisos (Control de Acceso RBAC)
+-- Catálogo de Roles y Permisos (Control de Acceso RBAC)
 CREATE TABLE rol (
     id_rol INT IDENTITY(1,1) PRIMARY KEY,
     nombre NVARCHAR(50) NOT NULL UNIQUE,
@@ -41,7 +31,7 @@ CREATE TABLE rol_permiso (
 );
 GO
 
--- 2. Usuarios del sistema (Personal de atención, Coordinadores, Administradores)
+-- Usuarios del sistema (Personal de atención, Coordinadores, Administradores)
 CREATE TABLE usuario (
     id_usuario INT IDENTITY(1,1) PRIMARY KEY,
     id_rol INT NOT NULL,
@@ -55,7 +45,7 @@ CREATE TABLE usuario (
 );
 GO
 
--- 3. Estudiantes (Identificación única institucional)
+-- Estudiantes (Identificación única institucional)
 CREATE TABLE estudiante (
     id_estudiante INT IDENTITY(1,1) PRIMARY KEY,
     carnet NVARCHAR(20) NOT NULL UNIQUE,
@@ -68,7 +58,7 @@ CREATE TABLE estudiante (
 );
 GO
 
--- 4. Catálogo de Categorías de Solicitud
+-- Catálogo de Categorías de Solicitud
 CREATE TABLE categoria_solicitud (
     id_categoria INT IDENTITY(1,1) PRIMARY KEY,
     nombre NVARCHAR(80) NOT NULL UNIQUE,
@@ -78,7 +68,7 @@ CREATE TABLE categoria_solicitud (
 );
 GO
 
--- 5. Solicitudes de Atención Estudiantil
+-- Solicitudes de Atención Estudiantil
 CREATE TABLE solicitud (
     id_solicitud INT IDENTITY(1,1) PRIMARY KEY,
     codigo_seguimiento NVARCHAR(30) NOT NULL UNIQUE,
@@ -104,7 +94,7 @@ CREATE TABLE solicitud (
 );
 GO
 
--- 6. Citas de Atención
+-- Citas de Atención
 CREATE TABLE cita (
     id_cita INT IDENTITY(1,1) PRIMARY KEY,
     id_solicitud INT NOT NULL,
@@ -131,7 +121,7 @@ CREATE INDEX idx_cita_responsable_fecha
     ON cita (id_responsable, fecha_cita, hora_inicio, hora_fin);
 GO
 
--- 7. Bitácora / Historial Inmutable de Solicitudes
+-- Bitácora / Historial Inmutable de Solicitudes
 CREATE TABLE historial_solicitud (
     id_historial INT IDENTITY(1,1) PRIMARY KEY,
     id_solicitud INT NOT NULL,
@@ -153,7 +143,7 @@ CREATE TABLE historial_solicitud (
 );
 GO
 
--- 8. Registro de Notificaciones (Integración con Servicio Externo)
+-- Registro de Notificaciones (Integración con Servicio Externo)
 CREATE TABLE notificacion (
     id_notificacion INT IDENTITY(1,1) PRIMARY KEY,
     id_solicitud INT NOT NULL,
