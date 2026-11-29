@@ -1,5 +1,5 @@
 # Problema, objetivos y alcance — Sistema Integral de Gestión de Atención Universitaria
-
+**[Pagina principal](../README.md)**
 ## 1. Descripción del problema
 Una institución de educación superior recibe solicitudes de atención estudiantil a través de distintos canales, lo que genera dispersión de la información y dependencia de registros manuales. Esta situación provoca que no siempre sea posible identificar con rapidez quién es responsable de cada caso, que ocurran conflictos al programar citas, que se pierda el historial de atención y que resulte difícil elaborar reportes confiables para la toma de decisiones.
 
