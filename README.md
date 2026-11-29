@@ -24,7 +24,7 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
 ## Enlaces a documentos y diagramas
 * **Análisis:** [Documento de análisis](./01-analisis/)
 * **Modelado UML:** [Archivo editable proyecto.mdj](./02-modelo-uml/proyecto.mdj) y [Diagramas exportados](./02-modelo-uml/exportaciones/)
-* **Estructura SQL:** [Modelo lógico, diccionario y script SQL](./03-persistencia/)
+* **Estructura SQL:** [Modelo lógico, diccionario y script SQL](./03-persistencia/Base_Instituto.sql)
 * **Scrum:** [Backlogs, seguimiento y retrospectiva](./04-scrum/)
 * **Validación:** [Informe de validación](./05-validacion/)
 * **Presentación:** [Presentación para defensa](./07-presentacion/)
