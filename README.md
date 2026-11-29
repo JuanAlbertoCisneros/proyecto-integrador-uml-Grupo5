@@ -9,9 +9,9 @@ El **Sistema Integral de Gestión de Atención Universitaria** es la propuesta d
 * **Fuera de alcance:** *(Detallar aquí lo que el equipo excluyó explícitamente, por ejemplo: pasarela de pagos en línea, aplicación móvil nativa o integración en producción con sistemas académicos externos no modelados).*
 
 ## Integrantes y roles laborales
-* **Alexa Nicole Márquez Fernández** (17-3920-2025) — *[Rol laboral, p. ej.: Analista de Requisitos y Líder de Documentación]*.
-* **Juan Alberto Cisneros Ayala** (27-2794-2026) — *[Rol laboral, p. ej.: Arquitecto UML y Especialista en Comportamiento]*.
-* **Claudia Carolina Martínez Pérez** (25-1225-2025) — *[Rol laboral, p. ej.: Especialista en Persistencia, Scrum Master y Validación]*.
+* **Alexa Nicole Márquez Fernández** - 17-3920-2025
+* **Juan Alberto Cisneros Ayala** - 27-2794-2026
+* **Claudia Carolina Martínez Pérez** - 25-1225-2025
 
 ## Herramientas utilizadas
 * **Modelado UML:** StarUML versión 5.1.0
