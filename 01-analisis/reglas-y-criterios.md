@@ -1,5 +1,5 @@
 # Reglas de negocio, criterios de aceptación, supuestos y restricciones
-
+**[Pagina principal](../README.md)**
 ## 1. Reglas de negocio
 * **RN-01:** Cada estudiante debe identificarse de manera única.
 * **RN-02:** Toda solicitud se asocia a un estudiante, fecha de registro, categoría y estado.
