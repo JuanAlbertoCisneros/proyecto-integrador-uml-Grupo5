@@ -1,5 +1,5 @@
 # Requisitos funcionales y no funcionales
-
+**[Pagina principal](../README.md)**
 ## 1. Requisitos funcionales
 * **RF-01 — Registro y consulta de estudiantes:** Permitir registrar estudiantes con identificación única y consultar sus datos básicos.
 * **RF-02 — Registro de solicitudes:** Permitir registrar una solicitud vinculada a un estudiante, fecha de registro, categoría y estado inicial.
