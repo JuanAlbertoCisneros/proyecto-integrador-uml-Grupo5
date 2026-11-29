@@ -22,7 +22,8 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
 * **Documentación** GitHub.
 
 ## Enlaces a documentos y diagramas
-* **Análisis:** [Documento de análisis](./01-analisis/)
+* **Análisis:** [Documento de análisis]
+* * [Problema y alcance](./01-analisis/problema-y-alcance-md) 
 * **Modelado UML:** [Archivo editable proyecto.mdj](./02-modelo-uml/proyecto.mdj) y [Diagramas exportados](./02-modelo-uml/exportaciones/)
 * **Estructura SQL:** [Modelo lógico, diccionario y script SQL](./03-persistencia/Base_Instituto.sql)
 * **Scrum:** [Backlogs, seguimiento y retrospectiva](./04-scrum/)
