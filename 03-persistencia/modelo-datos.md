@@ -1,6 +1,6 @@
 # Modelo lógico de datos — Sistema de 'Gestión de Atención Directa'
 
-Motor de referencia: **SQL Server**. Coherente con el modelo de clases UML (`Estudiante`, `Usuario`, `Rol`, `Permiso`, `PersonalAtencion`, `Coordinador`, `Administrador`, `CategoriaSolicitud`, `Solicitud`, `Cita`, `HistorialSolicitud`, `Notificacion`)[cite: 4].
+Motor de referencia: **SQL Server**. Coherente con el modelo de clases UML (`Estudiante`, `Usuario`, `Rol`, `Permiso`, `PersonalAtencion`, `Coordinador`, `Administrador`, `CategoriaSolicitud`, `Solicitud`, `Cita`, `HistorialSolicitud`, `Notificacion`)
 
 ## 1. Diagrama lógico (relaciones y cardinalidades)
 
@@ -20,3 +20,5 @@ erDiagram
   PERSONAL_ATENCION ||--o{ CITA : "conduce (1:1:0..*)"
   SOLICITUD ||--|{ HISTORIAL_SOLICITUD : "conserva (1:1..*)"
   SOLICITUD ||--o{ NOTIFICACION : "dispara (1:0..*)"
+```
+Diagrama provisionado por IA.
