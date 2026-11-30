@@ -28,6 +28,8 @@ Para abrir el archivo proyecto.mdj, hace falta descargarlo y abrirlo en su aplic
 <img width="100%" height="relative" alt="02-Actividad" src="./IMGs/02-Actividad.png" />
 
 ## 3. Secuencia (`03-secuencia.png`)
+* **[Reglas](../01-analisis/reglas-y-criterios.md)**
+* **[Requisitos](../01-analisis/requisitos.md)**
 * **Escenario representativo:** Programación o reprogramación de una cita asociada a una solicitud (`RF-05` / `RF-06`, `RN-04`, `RN-05`, `RF-10`).
 * **Líneas de vida y mensajes:**
   1. Personal de atención / Coordinador solicita programar/modificar cita en la interfaz/controlador.
@@ -36,11 +38,15 @@ Para abrir el archivo proyecto.mdj, hace falta descargarlo y abrirlo en su aplic
 <img width="100%" height="relative" alt="03-Secuencia" src="./IMGs/03-Secuencia.png" />
 
 ## 4. Comunicación (`04-comunicacion.png`)
+* **[Reglas](../01-analisis/reglas-y-criterios.md)**
+* **[Requisitos](../01-analisis/requisitos.md)**
 * **Escenario representativo:** Registro de resultados y cierre de solicitud (`RF-08`, `RN-05`, `RN-06`, `RF-10`).
 * **Colaboración:** Muestra los objetos participantes (`ControladorAtencion`, `Solicitud`, `HistorialSolicitud`, `NotificadorExterno`) y los mensajes numerados en orden lógico para registrar observaciones/resultado, cambiar estado a *Cerrada*, guardar entrada en historial y emitir notificación.
 <img width="100%" height="relative" alt="04-Comunicacion" src="./IMGs/04-Comunicacion.png" />
 
 ## 5. Máquina de estados (`05-estados-solicitud.png`)
+* **[Reglas](../01-analisis/reglas-y-criterios.md)**
+* **[Requisitos](../01-analisis/requisitos.md)**
 * **Entidad modelada:** `Solicitud`.
 * **Estados sugeridos:**
   * `Registrada` (estado inicial al crearse con `RF-02`)
@@ -66,14 +72,14 @@ Para abrir el archivo proyecto.mdj, hace falta descargarlo y abrirlo en su aplic
   * `HistorialSolicitud`: `-idHistorial`, `-fechaCambio`, `-estadoAnterior`, `-estadoNuevo`, `-detalle` | `+registrarEvento()`
   * `Notificacion`: `-idNotificacion`, `-fechaEnvio`, `-canal`, `-estadoEnvio` | `+enviar()`
 * **Multiplicidades de referencia:**
-  * `Estudiante "1" ---> "0..*" Solicitud`
-  * `CategoriaSolicitud "1" ---> "0..*" Solicitud`
-  * `PersonalAtencion "0..1" ---> "0..*" Solicitud` (responsable asignado)
-  * `Solicitud "1" ---> "0..*" Cita`
-  * `PersonalAtencion "1" ---> "0..*" Cita`
-  * `Solicitud "1" *--> "1..*" HistorialSolicitud` (composición: el historial pertenece al ciclo de vida de la solicitud)
-  * `Solicitud "1" ---> "0..*" Notificacion`
-  * `Rol "0..*" --- "0..*" Permiso` (resuelta en persistencia mediante tabla intermedia)
+  * `Estudiante "1-M" Solicitud`
+  * `CategoriaSolicitud "1-M" Solicitud`
+  * `PersonalAtencion "0/1-M" Solicitud` (responsable asignado)
+  * `Solicitud "1-M" Cita`
+  * `PersonalAtencion "1-M" Cita`
+  * `Solicitud "1-M" HistorialSolicitud` (composición: el historial pertenece al ciclo de vida de la solicitud)
+  * `Solicitud "1-M" Notificacion`
+  * `Rol "1/M-M" Permiso` (resuelta en persistencia mediante tabla intermedia)
 <img width="100%" height="relative" alt="06-Clases" src="./IMGs/06-Clases.png" />
 
 ## 7. Paquetes (`07-paquetes.png`)
