@@ -34,11 +34,11 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
   * [Diccionario de datos](./03-persistencia/Diccionario-datos)
   * [SQL](./03-persistencia/Base_Instituto.sql)
 * **Scrum**
-  *[Backlogs](./04-scrum/product-backlog.md)
-  *[Srpint backlogs](./04-scrum/sprint-backlog.md)
-  *[En retrospectiva](./04-scrum/retrospectiva.md)
+  * [Backlogs](./04-scrum/product-backlog.md)
+  * [Srpint backlogs](./04-scrum/sprint-backlog.md)
+  * [En retrospectiva](./04-scrum/retrospectiva.md)
 * **Validación**
-  *[Informe de validación](./05-validacion/validacion.md)
+  * [Informe de validación](./05-validacion/validacion.md)
 * **Video:**
   [Video](./06-video/video.mp4)
 
