@@ -22,4 +22,4 @@ erDiagram
   SOLICITUD ||--|{ HISTORIAL_SOLICITUD : "conserva (1:1..*)"
   SOLICITUD ||--o{ NOTIFICACION : "dispara (1:0..*)"
 ```
-Diagrama provisionado por IA.
+
