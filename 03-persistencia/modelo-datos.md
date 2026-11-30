@@ -1,4 +1,5 @@
 # Modelo lógico de datos — Sistema de 'Gestión de Atención Directa'
+**[Pagina principal](../README.md)**
 
 Motor de referencia: **SQL Server**. Coherente con el modelo de clases UML (`Estudiante`, `Usuario`, `Rol`, `Permiso`, `PersonalAtencion`, `Coordinador`, `Administrador`, `CategoriaSolicitud`, `Solicitud`, `Cita`, `HistorialSolicitud`, `Notificacion`)
 
