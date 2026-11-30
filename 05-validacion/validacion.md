@@ -1,4 +1,5 @@
-# Informe de validación y coherencia
+# Validación
+**[Pagina principal](../README.md)**
 
 ## 1. Coherencia entre análisis, UML y persistencia
 * **Actores y roles:** Los actores del análisis (`Estudiante`, `Personal de atención`, `Coordinador`, `Administrador` y `Servicio externo de notificaciones`) se reflejan en el diagrama de casos de uso, en los escenarios de interacción y en la estructura de usuarios/roles/permisos del modelo lógico y SQL.
