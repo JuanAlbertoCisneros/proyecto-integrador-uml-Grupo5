@@ -1,5 +1,5 @@
-
 # Diccionario de datos — Sistema Integral de Gestión de Atención Universitaria
+**[Pagina principal](../README.md)**
 
 | Tabla | Campo | Tipo de dato (SQL Server) | Nulo | Clave / Restricción | Descripción |
 | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -40,5 +40,3 @@
 | `NOTIFICACION` | `id_solicitud` | `INT` | No | `FK -> SOLICITUD` | Solicitud relacionada con la notificación (`RF-10`). |
 | `NOTIFICACION` | `fecha_envio` | `DATETIME2` | No | — | Fecha y hora de envío o intento de envío. |
 | `NOTIFICACION` | `estado_envio` | `VARCHAR(25)` | No | `CHECK` | Resultado del envío (`Pendiente`, `Enviada`, `Fallida`). |
-
-Tabla organizada por IA
