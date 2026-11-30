@@ -16,7 +16,7 @@ Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`)
   * Administrar usuarios, roles y permisos (`RF-09`)
   * Generar reportes de gestión (`RF-11`)
 * **Relaciones:** `<<include>>` (por ejemplo, validar permisos/autenticación o registrar en historial) y `<<extend>>` (por ejemplo, notificar cambio relevante vía Servicio externo de notificaciones).
-<img width="322" height="227" alt="Captura de pantalla 2026-11-28 213001" src="./01-Caso-de-uso.png" />
+<img width="100%" height="relative" alt="Captura de pantalla 2026-11-28 213001" src="./01-Caso-de-uso.png" />
 
 ## 2. Actividad (`02-actividad.png`)
 * **Proceso modelado:** Atención integral de una solicitud desde su registro hasta su cierre (incluyendo asignación, programación/reprogramación de cita y resolución).
