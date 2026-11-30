@@ -1,7 +1,7 @@
 # proyecto-integrador-uml-Grupo5
 
 ## Descripción del proyecto
-El **Sistema de Gestión de Atención Directa** es la propuesta de diseño desarrollada por este equipo; para resolver la dificultad de dispersión de información, seguimiento manual, conflictos de citas, pérdida del historial y para generar reportes de la institución. El proyecto abarca el análisis de requisitos, el modelado UML, la arquitectura y el diseño de persistencia.
+El Sistema de **Gestión de Atención Directa** es la propuesta de diseño desarrollada por este equipo; para resolver la dificultad de dispersión de información, seguimiento manual, conflictos de citas, pérdida del historial y para generar reportes de la institución. El proyecto abarca el análisis de requisitos, el modelado UML, la arquitectura y el diseño de persistencia.
 
 ## Objetivo y alcance
 #### **Objetivo general**
