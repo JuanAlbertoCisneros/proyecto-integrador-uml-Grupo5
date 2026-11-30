@@ -1,7 +1,9 @@
 # Guía de modelado UML — Sistema de 'Gestión de Atención Directa'.
 **[Pagina principal](../README.md)**
 
-Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`).
+Herramienta de modelado: **StarUML versión 5** (archivo fuente: [proyecto.mdj](./proyecto.mdj)).
+
+Para abrir el archivo proyecto.mdj, hace falta descargarlo y abrirlo en su aplicacion de StarUML, version 5.1.0. y accesar de manera individual a cada uno desde el apartado llamado "Working diagrams"
 
 ## 1. Casos de uso ([01-casos-de-uso.png](./01-Caso-de-uso.png))
 * **Límite del sistema:** Sistema Integral de Gestión de Atención Universitaria.
