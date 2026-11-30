@@ -22,31 +22,37 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
 * **Documentación** GitHub.
 
 ## Enlaces a documentos y diagramas
-* **Análisis:**
+* **Análisis**
   * [Problema y alcance](./01-analisis/problema-y-alcance.md) 
   * [Reglas y criterios](./01-analisis/reglas-y-criterios.md) 
   * [Requisitos](./01-analisis/requisitos.md) 
   * [Trazabilidad](./01-analisis/trazabilidad.md) 
-* **Modelado UML:** [Diagramas UML](./02-modelo-uml/diagramas-uml.md)
-* **Estructura SQL:**
+* **Modelado UML**
+  *[Diagramas UML](./02-modelo-uml/diagramas-uml.md)
+* **Estructura SQL**
   * [Modelo de datos](./03-persistencia/modelo-datos.sql)
   * [Diccionario de datos](./03-persistencia/Diccionario-datos)
   * [SQL](./03-persistencia/Base_Instituto.sql)
-* **Scrum:** [Backlogs, seguimiento y retrospectiva](./04-scrum/)
-* **Validación:** [Informe de validación](./05-validacion/)
-* **Presentación:** [Presentación para defensa](./07-presentacion/)
+* **Scrum**
+  *[Backlogs](./04-scrum/product-backlog.md)
+  *[Srpint backlogs](./04-scrum/sprint-backlog.md)
+  *[En retrospectiva](./04-scrum/retrospectiva.md)
+* **Validación**
+  *[Informe de validación](./05-validacion/validacion.md)
+* **Video:**
+  [Video](./06-video/video.mp4)
 
 ## Instrucciones para abrir el archivo `.mdj`
-1. Descarga o clona el repositorio público desde GitHub.
+1. Descarga, clona el repositorio público desde GitHub, o Descarga directamente el archivo `proyecto.mdj` dentro de la carpeta `02-modelo-uml`.
 2. Abre **StarUML versión 5.1.0** (compatible con archivos `.mdj` de StarUML v5).
-3. Ve a **File > Open** y selecciona `02-modelo-uml/proyecto.mdj`.
-4. Explora los diagramas en el *Model Explorer* o revisa las imágenes exportadas en `02-modelo-uml/exportaciones/`.
+3. Ve a **File > Open** y selecciona el archivo `proyecto.mdj` ya sea con o sin el repositorio.
+**Listo**
 
 ## Descripción del modelo de datos
-El modelo lógico se deriva directamente del diagrama de clases y organiza las entidades principales (estudiantes, solicitudes, categorías, citas, personal/usuarios, historial de seguimiento y notificaciones), resolviendo las relaciones de muchos a muchos mediante tablas intermedias, definiendo claves primarias (PK) y foráneas (FK), y aplicando normalización e integridad referencial en SQL Server.
+El modelo lógico se deriva directamente del diagrama de clases y organiza las entidades principales (usuario, estudiantes, personal, solicitudes, categorías, citas, historial de seguimiento y notificaciones), resolviendo las relaciones de muchos a muchos mediante tablas intermedias, definiendo claves primarias (PK) y foráneas (FK), y aplicando normalización e integridad referencial en SQL Server.
 
 ## Video explicativo (2 minutos)
-* **Archivo en el repositorio:**.
+* <video width="100%" controls src="./06-video/video.mp4"> Tu navegador no soporta la reproducción de video.</video>
 
 ## Resumen de Scrum y conclusiones
 * **Resumen de Scrum:** El trabajo se organizó en sprints enfocados en requisitos, comportamiento UML, arquitectura/clases, persistencia y validación/defensa, registrando backlogs, avances, impedimentos y retrospectiva en `04-scrum/`.
