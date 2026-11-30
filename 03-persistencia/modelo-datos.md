@@ -1,4 +1,4 @@
-# Modelo lógico de datos — Sistema Integral de Gestión de Atención Universitaria
+# Modelo lógico de datos — Sistema de 'Gestión de Atención Directa'
 
 Motor de referencia: **SQL Server**. Coherente con el modelo de clases UML (`Estudiante`, `Usuario`, `Rol`, `Permiso`, `PersonalAtencion`, `Coordinador`, `Administrador`, `CategoriaSolicitud`, `Solicitud`, `Cita`, `HistorialSolicitud`, `Notificacion`)[cite: 4].
 
