@@ -22,13 +22,16 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
 * **Documentación** GitHub.
 
 ## Enlaces a documentos y diagramas
-* **Análisis:** [Documento de análisis]
+* **Análisis:**
   * [Problema y alcance](./01-analisis/problema-y-alcance.md) 
   * [Reglas y criterios](./01-analisis/reglas-y-criterios.md) 
   * [Requisitos](./01-analisis/requisitos.md) 
   * [Trazabilidad](./01-analisis/trazabilidad.md) 
 * **Modelado UML:** [Diagramas UML](./02-modelo-uml/diagramas-uml.md)
-* **Estructura SQL:** [Modelo lógico, diccionario y script SQL](./03-persistencia/Base_Instituto.sql)
+* **Estructura SQL:**
+  * [Modelo de datos](./03-persistencia/modelo-datos.sql)
+  * [Diccionario de datos](./03-persistencia/Diccionario-datos)
+  * [SQL](./03-persistencia/Base_Instituto.sql)
 * **Scrum:** [Backlogs, seguimiento y retrospectiva](./04-scrum/)
 * **Validación:** [Informe de validación](./05-validacion/)
 * **Presentación:** [Presentación para defensa](./07-presentacion/)
