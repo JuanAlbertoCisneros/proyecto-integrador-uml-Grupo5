@@ -69,22 +69,28 @@ CREATE TABLE categoria_solicitud (
 GO
 
 -- Solicitudes de Atención Estudiantil
+-- Estados alineados con el ciclo de vida: REGISTRADA -> ASIGNADA -> PENDIENTE_CITA / EN_ATENCION -> CERRADA -> REABIERTA
 CREATE TABLE solicitud (
     id_solicitud INT IDENTITY(1,1) PRIMARY KEY,
     codigo_seguimiento NVARCHAR(30) NOT NULL UNIQUE,
     id_estudiante INT NOT NULL,
     id_categoria INT NOT NULL,
-    id_responsable INT NULL, -- Puede crearse sin asignar inicialmente
+    id_responsable INT NULL,
     asunto NVARCHAR(150) NOT NULL,
     descripcion NVARCHAR(MAX) NOT NULL,
     estado NVARCHAR(30) NOT NULL DEFAULT 'REGISTRADA'
-        CONSTRAINT chk_solicitud_estado CHECK (estado IN ('REGISTRADA', 'ASIGNADA', 'EN_PROCESO', 'CITA_PROGRAMADA', 'CERRADA', 'REABIERTA')),
+        CONSTRAINT chk_solicitud_estado CHECK (estado IN (
+            'REGISTRADA', 'ASIGNADA', 'PENDIENTE_CITA', 'EN_ATENCION', 'CERRADA', 'REABIERTA'
+        )),
     prioridad NVARCHAR(20) NOT NULL DEFAULT 'MEDIA'
         CONSTRAINT chk_solicitud_prioridad CHECK (prioridad IN ('BAJA', 'MEDIA', 'ALTA', 'URGENTE')),
     resultado_atencion NVARCHAR(MAX) NULL,
     observaciones_cierre NVARCHAR(MAX) NULL,
     fecha_registro DATETIME2 NOT NULL DEFAULT GETDATE(),
     fecha_cierre DATETIME2 NULL,
+    CONSTRAINT chk_solicitud_cierre CHECK (
+        (estado <> 'CERRADA') OR (resultado_atencion IS NOT NULL AND fecha_cierre IS NOT NULL)
+    ),
     CONSTRAINT fk_solicitud_estudiante FOREIGN KEY (id_estudiante)
         REFERENCES estudiante(id_estudiante),
     CONSTRAINT fk_solicitud_categoria FOREIGN KEY (id_categoria)
@@ -92,6 +98,10 @@ CREATE TABLE solicitud (
     CONSTRAINT fk_solicitud_responsable FOREIGN KEY (id_responsable)
         REFERENCES usuario(id_usuario)
 );
+GO
+
+CREATE INDEX idx_solicitud_estudiante_estado
+    ON solicitud (id_estudiante, estado, fecha_registro);
 GO
 
 -- Citas de Atención
@@ -116,7 +126,6 @@ CREATE TABLE cita (
 );
 GO
 
--- Índice para optimizar detección de solapamiento de horarios por responsable
 CREATE INDEX idx_cita_responsable_fecha
     ON cita (id_responsable, fecha_cita, hora_inicio, hora_fin);
 GO
@@ -125,7 +134,7 @@ GO
 CREATE TABLE historial_solicitud (
     id_historial INT IDENTITY(1,1) PRIMARY KEY,
     id_solicitud INT NOT NULL,
-    id_usuario_accion INT NULL, -- NULL si la acción fue iniciada por el estudiante
+    id_usuario_accion INT NULL,
     tipo_evento NVARCHAR(40) NOT NULL
         CONSTRAINT chk_historial_evento CHECK (tipo_evento IN (
             'CREACION', 'ASIGNACION', 'REASIGNACION', 'CAMBIO_ESTADO',
@@ -141,6 +150,10 @@ CREATE TABLE historial_solicitud (
     CONSTRAINT fk_historial_usuario FOREIGN KEY (id_usuario_accion)
         REFERENCES usuario(id_usuario)
 );
+GO
+
+CREATE INDEX idx_historial_solicitud_fecha
+    ON historial_solicitud (id_solicitud, fecha_evento);
 GO
 
 -- Registro de Notificaciones (Integración con Servicio Externo)
