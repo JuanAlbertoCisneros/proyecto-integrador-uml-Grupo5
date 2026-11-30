@@ -1,4 +1,4 @@
-# Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
+# Guía de modelado UML — Sistema de 'Gestión de Atención Directa'.
 **[Pagina principal](../README.md)**
 
 Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`).
