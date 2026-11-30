@@ -40,6 +40,7 @@ Registro y consulta de estudiantes; registro y categorización de solicitudes; a
 * **Validación**
   * [Informe de validación](./05-validacion/validacion.md)
 * **Video:**
+  [Guion](./06-video/guion-video.md)
   [Video](./06-video/video.mp4)
 
 ## Instrucciones para abrir el archivo `.mdj`
