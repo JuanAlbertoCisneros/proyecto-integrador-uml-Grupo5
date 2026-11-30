@@ -1,4 +1,6 @@
-# Sprint Backlogs e Incrementos
+# Sprint Backlogs
+
+
 
 * **Sprint 1 — Requisitos y alcance:**
   * *Tareas:* Levantar problema, objetivos, alcance/exclusiones, actores, requisitos (`RF-01`–`RF-11`, `RNF-01`–`RNF-06`), reglas, criterios de aceptación y casos de uso base.
