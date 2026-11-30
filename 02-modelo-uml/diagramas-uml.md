@@ -1,4 +1,4 @@
-<img width="1186" height="690" alt="image" src="https://github.com/user-attachments/assets/9b031c07-2dec-4eb0-8ff3-064c5b00e07d" /># Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
+# Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
 **[Pagina principal](../README.md)**
 
 Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`).
