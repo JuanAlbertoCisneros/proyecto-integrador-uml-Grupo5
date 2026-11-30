@@ -1,17 +1,16 @@
-
 # Decisiones de calidad y diseño
 
-## 1. Integridad y trazabilidad del historial (Auditabilidad y Mantenibilidad)
-* **Problema:** En el escenario actual se pierde el historial de atención y no se puede verificar con claridad qué cambios o acciones ocurrieron en cada solicitud.
-* **Decisión:** Registrar cada cambio de estado, asignación, cita, cierre o reapertura en la tabla `historial_solicitud` vinculada a `solicitud` y `usuario`, conservando los datos históricos al cerrar o reabrir una solicitud.
-* **Impacto esperado:** Garantiza un seguimiento auditable y confiable de cada caso sin perder información previa ante cierres o reaperturas autorizadas.
+## 1. Trazabilidad del historial (Auditabilidad y mantenibilidad)
+- **Problema:** Se pierde el historial de acciones y cambios de cada solicitud.
+- **Decisión:** Guardar cada evento (estado, asignación, cita, cierre o reapertura) en `historial_solicitud` vinculado a `solicitud` y `usuario`, sin borrar datos al cerrar o reabrir.
+- **Impacto:** Seguimiento auditable y confiable del ciclo de vida de cada caso.
 
-## 2. Prevención de solapamiento de citas y coherencia de datos (Integridad y Fiabilidad)
-* **Problema:** Se producen conflictos al programar citas para un mismo responsable en horarios coincidentes o con rangos inválidos.
-* **Decisión:** Exigir `hora_fin > hora_inicio` mediante restricción `CHECK`, indexar `(id_responsable, fecha_cita, hora_inicio, hora_fin)` en `cita` y validar disponibilidad del responsable antes de confirmar o reprogramar una cita.
-* **Impacto esperado:** Elimina choques de horarios para el mismo responsable y acelera la consulta de disponibilidad.
+## 2. Coherencia de citas y sin solapamientos (Integridad y fiabilidad)
+- **Problema:** Hay citas con rangos horarios inválidos o choques para un mismo responsable.
+- **Decisión:** Validar `hora_fin > hora_inicio` con `CHECK`, crear un índice en `cita` por `(id_responsable, fecha_cita, hora_inicio, hora_fin)` y comprobar disponibilidad antes de confirmar o reprogramar.
+- **Impacto:** Evita cruces de horarios y agiliza la búsqueda de disponibilidad.
 
-## 3. Desacoplamiento de notificaciones externas y control de permisos (Acoplamiento y Seguridad)
-* **Problema:** Mezclar el envío directo de avisos externos o la validación de permisos dentro de todas las vistas/operaciones aumenta el acoplamiento y expone acciones a usuarios no autorizados.
-* **Decisión:** Separar la gestión de roles/permisos (`rol`, `permiso`, `rol_permiso`) y aislar el envío de avisos mediante un componente adaptador y el registro en `notificacion`.
-* **Impacto esperado:** Refuerza el control de acceso según rol y permite cambiar o ajustar el servicio externo de notificaciones sin alterar el núcleo de solicitudes y citas.
+## 3. Permisos y notificaciones desacopladas (Acoplamiento y seguridad)
+- **Problema:** Validar permisos y enviar avisos externos en las vistas/operaciones acopla el sistema y abre riesgos de acceso indebido.
+- **Decisión:** Gestionar accesos con `rol`, `permiso` y `rol_permiso`, y aislar el envío externo tras un adaptador registrado en `notificacion`.
+- **Impacto:** Control de acceso por rol más seguro y cambios en notificaciones sin tocar solicitudes ni citas.
