@@ -1,4 +1,4 @@
-# Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
+<img width="1186" height="690" alt="image" src="https://github.com/user-attachments/assets/9b031c07-2dec-4eb0-8ff3-064c5b00e07d" /># Guía de modelado UML — Sistema Integral de Gestión de Atención Universitaria
 **[Pagina principal](../README.md)**
 
 Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`).
@@ -6,7 +6,7 @@ Herramienta de modelado: **StarUML versión 5** (archivo fuente: `proyecto.mdj`)
 ## 1. Casos de uso (`01-casos-de-uso.png`)
 * **Límite del sistema:** Sistema Integral de Gestión de Atención Universitaria.
 * **Actores:** Estudiante, Personal de atención, Coordinador, Administrador y Servicio externo de notificaciones.
-* **Casos de uso principales:**
+* **Casos de uso principales:** Reglas
   * Registrar solicitud de atención (`RF-02`, `RF-03`)
   * Consultar estado e historial de solicitud (`RF-07`)
   * Asignar solicitud a responsable (`RF-04`)
