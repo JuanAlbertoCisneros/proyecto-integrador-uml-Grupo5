@@ -70,7 +70,7 @@ Analizar, modelar y diseñar un sistema integral que centralice las solicitudes 
 El modelo lógico se deriva directamente del diagrama de clases integrado y organiza las entidades principales (`usuario`, `rol`, `permiso`, `estudiante`, `categoria_solicitud`, `solicitud`, `cita`, `historial_solicitud` y `notificacion`). Resuelve las relaciones muchos a muchos mediante tablas intermedias (`rol_permiso` y `usuario_rol`), aplica normalización hasta Tercera Forma Normal (3FN) y garantiza la integridad referencial y reglas de negocio mediante claves primarias (`PK`), foráneas (`FK`) y restricciones `CHECK` en SQL Server.
 
 ## Video explicativo (2 minutos)
-* **Ubicación en repositorio:** [`06-video/`](06-video/README.md) (`solucion-2-minutos.mp4`).
+* **Ubicación en repositorio:** [`06-video/`](06-video/guion-video.md) (`01-Video.mp4`).
 * **Contenido:** Síntesis de 2 minutos exactos cubriendo el problema universitario, la solución propuesta, los diagramas UML representativos, la arquitectura/persistencia y los beneficios operativos.
 <video width="100%" controls>
   <source src="./06-video/01-Video.mp4" type="video/mp4">
