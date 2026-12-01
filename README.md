@@ -27,9 +27,9 @@ Analizar, modelar y diseñar un sistema integral que centralice las solicitudes 
 ## Integrantes y roles laborales
 *(En equipos de tres integrantes se combinan responsabilidades cubriendo los seis roles definidos en la guía)*:
 
+* **Alexa Nicole Marquez Fernandez** (`17-3920-2025`) — Analista de Sistemas y Requisitos / Apoyo en Gestión Scrum (descripción del problema y justificación, objetivos, alcance, identificación de interesados y actores, requisitos funcionales y no funcionales, reglas de negocio, criterios de aceptación, diagrama de casos de uso, elaboración del Product Backlog y Sprint Backlog).
 * **Juan Alberto Cisneros Ayala** (`27-2794-2026`) — *Arquitecto de Software y Modelador UML* / *Analista de Sistemas y Requisitos* / *Diseñador de Datos y Persistencia* (diagrama de clases integrado, arquitectura de paquetes/componentes/despliegue, modelo lógico, diccionario y script SQL, levantamiento de alcance, requisitos, trazabilidad y diagramas de comportamiento).
 * **Claudia Carolina Martínez Pérez** (`25-1225-2025`) — *Scrum Master y Coordinadora* / *Analista de Procesos e Interacciones* / *Responsable de Calidad, Integración y Documentación* (gestión de Product/Sprint Backlogs, seguimiento, retrospectiva, validación integral, reglas de negocio y consolidación del repositorio).
-* **Alexa Nicole Marquez Fernandez** (17-3920-2025) — Analista de Sistemas y Requisitos / Apoyo en Gestión Scrum (descripción del problema y justificación, objetivos, alcance, identificación de interesados y actores, requisitos funcionales y no funcionales, reglas de negocio, criterios de aceptación, diagrama de casos de uso, elaboración del Product Backlog y Sprint Backlog).
 
 ## Herramientas utilizadas
 * **Modelado UML:** StarUML versión 5.1.0 (archivo fuente `.mdj` y exportaciones `.png`).
@@ -72,11 +72,7 @@ El modelo lógico se deriva directamente del diagrama de clases integrado y orga
 ## Video explicativo (2 minutos)
 * **Ubicación en repositorio:** [`06-video/`](06-video/guion-video.md) (`01-Video.mp4`).
 * **Contenido:** Síntesis de 2 minutos exactos cubriendo el problema universitario, la solución propuesta, los diagramas UML representativos, la arquitectura/persistencia y los beneficios operativos.
-<video width="100%" controls>
-  <source src="./06-video/01-Video.mp4" type="video/mp4">
-  Your browser does not support HTML video.
-</video>
-
+[![Ver video](https://img.youtube.com/vi/nxn-yTJXv_U/0.jpg)](https://www.youtube.com/watch?v=nxn-yTJXv_U)
 
 ## Resumen de Scrum y conclusiones
 * **Resumen de Scrum:** El desarrollo se organizó en 5 sprints iterativos enfocados en análisis/alcance, comportamiento UML, estructura/arquitectura, persistencia e integración/validación, documentando Product Backlog, Sprint Backlogs, seguimiento de impedimentos y retrospectiva en `04-scrum/`.
