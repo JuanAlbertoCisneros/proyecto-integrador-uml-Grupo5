@@ -72,6 +72,11 @@ El modelo lógico se deriva directamente del diagrama de clases integrado y orga
 ## Video explicativo (2 minutos)
 * **Ubicación en repositorio:** [`06-video/`](06-video/README.md) (`solucion-2-minutos.mp4`).
 * **Contenido:** Síntesis de 2 minutos exactos cubriendo el problema universitario, la solución propuesta, los diagramas UML representativos, la arquitectura/persistencia y los beneficios operativos.
+<video width="100%" controls>
+  <source src="./06-video/01-Video.mp4" type="video/mp4">
+  Your browser does not support HTML video.
+</video>
+
 
 ## Resumen de Scrum y conclusiones
 * **Resumen de Scrum:** El desarrollo se organizó en 5 sprints iterativos enfocados en análisis/alcance, comportamiento UML, estructura/arquitectura, persistencia e integración/validación, documentando Product Backlog, Sprint Backlogs, seguimiento de impedimentos y retrospectiva en `04-scrum/`.
