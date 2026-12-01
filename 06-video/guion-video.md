@@ -7,4 +7,10 @@
 * **1:15 - 1:40 | Arquitectura y persistencia:** Organización modular por paquetes/componentes, despliegue y modelo lógico relacional normalizado.
 * **1:40 - 2:00 | Beneficios y conclusión:** Trazabilidad completa, reducción de tiempos de atención y soporte a la toma de decisiones universitarias.
 
-<video width="100%" controls src="./01-Video.mp4" type="video/mp4" />
+<video controls width="100%">
+  <source
+    src="https://raw.githubusercontent.com/JuanAlbertoCisneros/proyecto-integrador-uml-Grupo5/main/06-video/01-Video.mp4"
+    type="video/mp4"
+  >
+  Your browser does not support video playback.
+</video>
