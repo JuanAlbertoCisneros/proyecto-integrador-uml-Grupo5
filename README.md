@@ -27,7 +27,6 @@ Analizar, modelar y diseñar un sistema integral que centralice las solicitudes 
 ## Integrantes y roles laborales
 *(En equipos de tres integrantes se combinan responsabilidades cubriendo los seis roles definidos en la guía)*:
 
-* **Alexa Nicole Marquez Fernandez** (`17-3920-2025`) — Analista de Sistemas y Requisitos / Apoyo en Gestión Scrum (descripción del problema y justificación, objetivos, alcance, identificación de interesados y actores, requisitos funcionales y no funcionales, reglas de negocio, criterios de aceptación, diagrama de casos de uso, elaboración del Product Backlog y Sprint Backlog).
 * **Juan Alberto Cisneros Ayala** (`27-2794-2026`) — *Arquitecto de Software y Modelador UML* / *Analista de Sistemas y Requisitos* / *Diseñador de Datos y Persistencia* (diagrama de clases integrado, arquitectura de paquetes/componentes/despliegue, modelo lógico, diccionario y script SQL, levantamiento de alcance, requisitos, trazabilidad y diagramas de comportamiento).
 * **Claudia Carolina Martínez Pérez** (`25-1225-2025`) — *Scrum Master y Coordinadora* / *Analista de Procesos e Interacciones* / *Responsable de Calidad, Integración y Documentación* (gestión de Product/Sprint Backlogs, seguimiento, retrospectiva, validación integral, reglas de negocio y consolidación del repositorio).
 
