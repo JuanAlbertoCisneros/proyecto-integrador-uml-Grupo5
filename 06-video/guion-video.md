@@ -8,5 +8,5 @@
 * **1:40 - 2:00 | Beneficios y conclusión:** Trazabilidad completa, reducción de tiempos de atención y soporte a la toma de decisiones universitarias.
 
 <video controls width="100%">
-  <source src="https://youtu.be/nxn-yTJXv_U" type="video/mp4">
+  <source src="https://www.youtube.com/watch?v=nxn-yTJXv_U">
 </video>
