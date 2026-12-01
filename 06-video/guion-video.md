@@ -7,6 +7,4 @@
 * **1:15 - 1:40 | Arquitectura y persistencia:** Organización modular por paquetes/componentes, despliegue y modelo lógico relacional normalizado.
 * **1:40 - 2:00 | Beneficios y conclusión:** Trazabilidad completa, reducción de tiempos de atención y soporte a la toma de decisiones universitarias.
 
-<video src="./01-Video.mp4" controls width="100%">
-  Tu navegador no soporta la reproducción de video.
-</video>
+[![Ver video](https://img.youtube.com/vi/nxn-yTJXv_U/0.jpg)](https://www.youtube.com/watch?v=nxn-yTJXv_U)
