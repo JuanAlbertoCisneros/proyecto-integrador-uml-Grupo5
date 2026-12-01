@@ -6,3 +6,5 @@
 * **0:45 - 1:15 | Diagramas UML clave:** Casos de uso, secuencia, máquina de estados de la solicitud y diagrama de clases integrado en StarUML v5.
 * **1:15 - 1:40 | Arquitectura y persistencia:** Organización modular por paquetes/componentes, despliegue y modelo lógico relacional normalizado.
 * **1:40 - 2:00 | Beneficios y conclusión:** Trazabilidad completa, reducción de tiempos de atención y soporte a la toma de decisiones universitarias.
+
+<video width="100%" controls src="./01-Video.mp4" type="video/mp4" />
